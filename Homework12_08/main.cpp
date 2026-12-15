@@ -18,4 +18,5 @@ int main() {
 	average = sum / input_value;
 	cout << input_value << "人のテスト結果の合計値は" << sum << "でした" << endl;
 	cout << "平均点は " << average << "でした" << endl;
+	delete[] score_array;
 }
